@@ -14,7 +14,7 @@ const uint8_t LCD_COLUMNS = 20;
 const uint8_t LCD_ROWS    = 4;
 const bool SENSOR_IS_LM35 = false;
 const bool LDR_READS_LOW_IN_DARK = true;
-const bool ALARM_ENABLED  = false;
+const bool ALARM_ENABLED  = true;
 
 LiquidCrystal_I2C lcd(LCD_ADDRESS, LCD_COLUMNS, LCD_ROWS);
 SoftwareSerial wemosLink(12, 9);         // RX (unused), TX = D9 -> divider -> Wemos D6
